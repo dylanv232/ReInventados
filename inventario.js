@@ -1127,6 +1127,17 @@ window.INVENTARIO = {
   "costos": [
     {
       "tipo": "fijo",
+      "nombre": "Cuota semanal x2",
+      "fecha": "2026-11-28",
+      "cantidad": 1,
+      "valorUnitario": 10000,
+      "total": 10000,
+      "id": "costo-1796094245746-1212",
+      "valor": 10000,
+      "periodo": "diario"
+    },
+    {
+      "tipo": "fijo",
       "nombre": "Cuota semanal",
       "fecha": "2026-10-16",
       "valor": 15000,
