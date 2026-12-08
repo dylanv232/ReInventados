@@ -3,8 +3,8 @@
 window.INVENTARIO = {
   "stock": {
     "aros": {
-      "cantidad": 50,
-      "actualizado": "2026-11-27"
+      "cantidad": 46,
+      "actualizado": "2026-12-05"
     },
     "atrapasuenos-azul": {
       "cantidad": 0,
@@ -15,8 +15,8 @@ window.INVENTARIO = {
       "actualizado": "2026-10-01"
     },
     "cintillos": {
-      "cantidad": 7,
-      "actualizado": "2026-11-08"
+      "cantidad": 5,
+      "actualizado": "2026-11-29"
     },
     "colgante-doble-sombrero-a": {
       "cantidad": 1,
@@ -27,8 +27,8 @@ window.INVENTARIO = {
       "actualizado": "2026-10-01"
     },
     "gargantillas-a": {
-      "cantidad": 61,
-      "actualizado": "2026-11-08"
+      "cantidad": 59,
+      "actualizado": "2026-12-05"
     },
     "gargantillas-b": {
       "cantidad": 3,
@@ -99,8 +99,8 @@ window.INVENTARIO = {
       "actualizado": "2026-10-01"
     },
     "pulsera": {
-      "cantidad": 70,
-      "actualizado": "2026-11-16"
+      "cantidad": 66,
+      "actualizado": "2026-11-29"
     },
     "minimurales": {
       "cantidad": 3,
@@ -119,8 +119,8 @@ window.INVENTARIO = {
       "actualizado": "2026-10-25"
     },
     "prod-1793843564422": {
-      "cantidad": 5,
-      "actualizado": "2026-12-03"
+      "cantidad": 2,
+      "actualizado": "2026-12-05"
     },
     "prod-1793843990208": {
       "cantidad": 0,
@@ -139,12 +139,12 @@ window.INVENTARIO = {
       "actualizado": "2026-11-04"
     },
     "prod-1794451650794": {
-      "cantidad": 7,
-      "actualizado": "2026-11-27"
+      "cantidad": 6,
+      "actualizado": "2026-11-29"
     },
     "prod-1794451684461": {
-      "cantidad": 10,
-      "actualizado": "2026-11-08"
+      "cantidad": 8,
+      "actualizado": "2026-12-05"
     },
     "prod-1796734839094": {
       "cantidad": 1,
@@ -157,9 +157,145 @@ window.INVENTARIO = {
     "prod-1796734947201": {
       "cantidad": 1,
       "actualizado": "2026-12-08"
+    },
+    "prod-1796735680997": {
+      "cantidad": 0,
+      "actualizado": "2026-11-29"
     }
   },
   "movimientos": [
+    {
+      "id": "mov-1796736235405-7466",
+      "productoId": "prod-1793843564422",
+      "productoNombre": "Tiaras",
+      "tipo": "venta",
+      "cantidad": 2,
+      "delta": -2,
+      "fecha": "2026-12-05",
+      "nota": "",
+      "precio": 8000,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796736224041-9734",
+      "productoId": "gargantillas-a",
+      "productoNombre": "Gargantillas A",
+      "tipo": "venta",
+      "cantidad": 2,
+      "delta": -2,
+      "fecha": "2026-12-05",
+      "nota": "",
+      "precio": 3000,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796736189661-9535",
+      "productoId": "aros",
+      "productoNombre": "Aros",
+      "tipo": "venta",
+      "cantidad": 3,
+      "delta": -3,
+      "fecha": "2026-12-05",
+      "nota": "",
+      "precio": 3000,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796736164090-5596",
+      "productoId": "prod-1794451684461",
+      "productoNombre": "Abanicos",
+      "tipo": "venta",
+      "cantidad": 1,
+      "delta": -1,
+      "fecha": "2026-12-05",
+      "nota": "",
+      "precio": 2000,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796735852200-7176",
+      "productoId": "prod-1796735680997",
+      "productoNombre": "Garganta 5000",
+      "tipo": "venta",
+      "cantidad": 1,
+      "delta": -1,
+      "fecha": "2026-11-29",
+      "nota": "",
+      "precio": null,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796735601119-2147",
+      "productoId": "prod-1793843564422",
+      "productoNombre": "Tiaras",
+      "tipo": "venta",
+      "cantidad": 1,
+      "delta": -1,
+      "fecha": "2026-11-29",
+      "nota": "",
+      "precio": 8000,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796735578541-2043",
+      "productoId": "aros",
+      "productoNombre": "Aros",
+      "tipo": "venta",
+      "cantidad": 1,
+      "delta": -1,
+      "fecha": "2026-11-29",
+      "nota": "",
+      "precio": 3000,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796735557435-164",
+      "productoId": "prod-1794451650794",
+      "productoNombre": "Posavasos",
+      "tipo": "venta",
+      "cantidad": 1,
+      "delta": -1,
+      "fecha": "2026-11-29",
+      "nota": "",
+      "precio": 4000,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796735528963-6305",
+      "productoId": "prod-1794451684461",
+      "productoNombre": "Abanicos",
+      "tipo": "venta",
+      "cantidad": 1,
+      "delta": -1,
+      "fecha": "2026-11-29",
+      "nota": "",
+      "precio": 2000,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796735484859-7961",
+      "productoId": "cintillos",
+      "productoNombre": "Cintillos",
+      "tipo": "venta",
+      "cantidad": 2,
+      "delta": -2,
+      "fecha": "2026-11-29",
+      "nota": "",
+      "precio": 4000,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796735431351-9380",
+      "productoId": "pulsera",
+      "productoNombre": "Pulsera",
+      "tipo": "venta",
+      "cantidad": 4,
+      "delta": -4,
+      "fecha": "2026-11-29",
+      "nota": "",
+      "precio": 2500,
+      "descuento": 0
+    },
     {
       "id": "mov-1796734785042-2815",
       "productoId": "llaveros",

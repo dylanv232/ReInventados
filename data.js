@@ -461,5 +461,18 @@ window.PRODUCTOS = [
     "imagenes": [
       "img/prod-1796734947201-1.jpg"
     ]
+  },
+  {
+    "id": "prod-1796735680997",
+    "nombre": "Garganta 5000",
+    "categoria": "Macramé",
+    "precio": "A consultar",
+    "descripcion": "",
+    "detalles": "",
+    "usos": "",
+    "estado": "disponible",
+    "imagenes": [
+      "img/prod-1796735680997-1.jpg"
+    ]
   }
 ];
