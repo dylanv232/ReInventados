@@ -422,5 +422,44 @@ window.PRODUCTOS = [
     "imagenes": [
       "img/prod-1794451684461-1.jpg"
     ]
+  },
+  {
+    "id": "prod-1796734839094",
+    "nombre": "Portamaceteros simple",
+    "categoria": "Macramé",
+    "precio": "5000",
+    "descripcion": "",
+    "detalles": "",
+    "usos": "",
+    "estado": "disponible",
+    "imagenes": [
+      "img/prod-1796734839094-1.jpg"
+    ]
+  },
+  {
+    "id": "prod-1796734888251",
+    "nombre": "Portamaceteros doble",
+    "categoria": "Macramé",
+    "precio": "8000",
+    "descripcion": "",
+    "detalles": "",
+    "usos": "",
+    "estado": "disponible",
+    "imagenes": [
+      "img/prod-1796734888251-1.jpg"
+    ]
+  },
+  {
+    "id": "prod-1796734947201",
+    "nombre": "Llavero XL",
+    "categoria": "Macramé",
+    "precio": "4500",
+    "descripcion": "",
+    "detalles": "",
+    "usos": "",
+    "estado": "disponible",
+    "imagenes": [
+      "img/prod-1796734947201-1.jpg"
+    ]
   }
 ];

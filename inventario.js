@@ -3,8 +3,8 @@
 window.INVENTARIO = {
   "stock": {
     "aros": {
-      "cantidad": 39,
-      "actualizado": "2026-10-31"
+      "cantidad": 50,
+      "actualizado": "2026-11-27"
     },
     "atrapasuenos-azul": {
       "cantidad": 0,
@@ -47,8 +47,8 @@ window.INVENTARIO = {
       "actualizado": "2026-10-01"
     },
     "llaveros": {
-      "cantidad": 13,
-      "actualizado": "2026-11-08"
+      "cantidad": 16,
+      "actualizado": "2026-12-03"
     },
     "minialtar": {
       "cantidad": 1,
@@ -119,8 +119,8 @@ window.INVENTARIO = {
       "actualizado": "2026-10-25"
     },
     "prod-1793843564422": {
-      "cantidad": 3,
-      "actualizado": "2026-11-08"
+      "cantidad": 5,
+      "actualizado": "2026-12-03"
     },
     "prod-1793843990208": {
       "cantidad": 0,
@@ -139,15 +139,87 @@ window.INVENTARIO = {
       "actualizado": "2026-11-04"
     },
     "prod-1794451650794": {
-      "cantidad": 1,
-      "actualizado": "2026-11-08"
+      "cantidad": 7,
+      "actualizado": "2026-11-27"
     },
     "prod-1794451684461": {
       "cantidad": 10,
       "actualizado": "2026-11-08"
+    },
+    "prod-1796734839094": {
+      "cantidad": 1,
+      "actualizado": "2026-12-08"
+    },
+    "prod-1796734888251": {
+      "cantidad": 1,
+      "actualizado": "2026-12-08"
+    },
+    "prod-1796734947201": {
+      "cantidad": 1,
+      "actualizado": "2026-12-08"
     }
   },
   "movimientos": [
+    {
+      "id": "mov-1796734785042-2815",
+      "productoId": "llaveros",
+      "productoNombre": "Llaveros",
+      "tipo": "reposicion",
+      "cantidad": 3,
+      "delta": 3,
+      "fecha": "2026-12-03",
+      "nota": "",
+      "precio": null,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796734708775-3834",
+      "productoId": "aros",
+      "productoNombre": "Aros",
+      "tipo": "reposicion",
+      "cantidad": 4,
+      "delta": 4,
+      "fecha": "2026-11-27",
+      "nota": "",
+      "precio": null,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796734680334-4932",
+      "productoId": "prod-1794451650794",
+      "productoNombre": "Posavasos",
+      "tipo": "reposicion",
+      "cantidad": 6,
+      "delta": 6,
+      "fecha": "2026-11-27",
+      "nota": "",
+      "precio": null,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796734645204-2718",
+      "productoId": "aros",
+      "productoNombre": "Aros",
+      "tipo": "reposicion",
+      "cantidad": 7,
+      "delta": 7,
+      "fecha": "2026-11-27",
+      "nota": "",
+      "precio": null,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796734620311-6005",
+      "productoId": "prod-1793843564422",
+      "productoNombre": "Tiaras",
+      "tipo": "reposicion",
+      "cantidad": 2,
+      "delta": 2,
+      "fecha": "2026-12-03",
+      "nota": "",
+      "precio": null,
+      "descuento": 0
+    },
     {
       "id": "mov-1794861651268-8546",
       "productoId": "pulsera",
@@ -1125,6 +1197,14 @@ window.INVENTARIO = {
     }
   ],
   "costos": [
+    {
+      "tipo": "fijo",
+      "nombre": "Cadenas, argollas de union, hilos, llaveros, agujas",
+      "fecha": "2026-11-25",
+      "valor": 41000,
+      "periodo": "diario",
+      "id": "costo-1796734198098-2934"
+    },
     {
       "tipo": "fijo",
       "nombre": "Yute",
