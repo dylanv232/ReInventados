@@ -3,7 +3,7 @@
 window.INVENTARIO = {
   "stock": {
     "aros": {
-      "cantidad": 46,
+      "cantidad": 45,
       "actualizado": "2026-12-05"
     },
     "atrapasuenos-azul": {
@@ -79,8 +79,8 @@ window.INVENTARIO = {
       "actualizado": "2026-10-01"
     },
     "porta-macetero-celeste": {
-      "cantidad": 1,
-      "actualizado": "2026-10-01"
+      "cantidad": 0,
+      "actualizado": "2026-12-05"
     },
     "porta-nova-doble": {
       "cantidad": 1,
@@ -147,12 +147,12 @@ window.INVENTARIO = {
       "actualizado": "2026-12-05"
     },
     "prod-1796734839094": {
-      "cantidad": 1,
-      "actualizado": "2026-12-08"
+      "cantidad": 3,
+      "actualizado": "2026-12-05"
     },
     "prod-1796734888251": {
-      "cantidad": 1,
-      "actualizado": "2026-12-08"
+      "cantidad": 5,
+      "actualizado": "2026-12-03"
     },
     "prod-1796734947201": {
       "cantidad": 1,
@@ -161,9 +161,121 @@ window.INVENTARIO = {
     "prod-1796735680997": {
       "cantidad": 0,
       "actualizado": "2026-11-29"
+    },
+    "prod-1796736295654": {
+      "cantidad": 1,
+      "actualizado": "2026-12-05"
     }
   },
   "movimientos": [
+    {
+      "id": "mov-1796736699953-9641",
+      "productoId": "aros",
+      "productoNombre": "Aros",
+      "tipo": "venta",
+      "cantidad": 4,
+      "delta": -4,
+      "fecha": "2026-12-05",
+      "nota": "",
+      "precio": 3000,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796736500500-1703",
+      "productoId": "porta-macetero-celeste",
+      "productoNombre": "Porta Macetero Celeste",
+      "tipo": "venta",
+      "cantidad": 1,
+      "delta": -1,
+      "fecha": "2026-12-05",
+      "nota": "",
+      "precio": 9000,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796736483599-3216",
+      "productoId": "prod-1796734839094",
+      "productoNombre": "Portamaceteros simple",
+      "tipo": "venta",
+      "cantidad": 1,
+      "delta": -1,
+      "fecha": "2026-12-05",
+      "nota": "",
+      "precio": 5000,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796736467700-5130",
+      "productoId": "prod-1796734839094",
+      "productoNombre": "Portamaceteros simple",
+      "tipo": "reposicion",
+      "cantidad": 1,
+      "delta": 1,
+      "fecha": "2026-12-03",
+      "nota": "",
+      "precio": null,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796736446493-2134",
+      "productoId": "prod-1796734888251",
+      "productoNombre": "Portamaceteros doble",
+      "tipo": "reposicion",
+      "cantidad": 2,
+      "delta": 2,
+      "fecha": "2026-12-03",
+      "nota": "",
+      "precio": null,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796736439093-6604",
+      "productoId": "prod-1796734888251",
+      "productoNombre": "Portamaceteros doble",
+      "tipo": "reposicion",
+      "cantidad": 2,
+      "delta": 2,
+      "fecha": "2026-12-03",
+      "nota": "",
+      "precio": null,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796736423546-3484",
+      "productoId": "prod-1796734839094",
+      "productoNombre": "Portamaceteros simple",
+      "tipo": "reposicion",
+      "cantidad": 2,
+      "delta": 2,
+      "fecha": "2026-12-03",
+      "nota": "",
+      "precio": null,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796736385864-3667",
+      "productoId": "prod-1796736295654",
+      "productoNombre": "Posavasos de 5",
+      "tipo": "venta",
+      "cantidad": 1,
+      "delta": -1,
+      "fecha": "2026-12-05",
+      "nota": "",
+      "precio": 5000,
+      "descuento": 0
+    },
+    {
+      "id": "mov-1796736369632-2775",
+      "productoId": "prod-1796736295654",
+      "productoNombre": "Posavasos de 5",
+      "tipo": "reposicion",
+      "cantidad": 1,
+      "delta": 1,
+      "fecha": "2026-12-03",
+      "nota": "",
+      "precio": null,
+      "descuento": 0
+    },
     {
       "id": "mov-1796736235405-7466",
       "productoId": "prod-1793843564422",
@@ -183,18 +295,6 @@ window.INVENTARIO = {
       "tipo": "venta",
       "cantidad": 2,
       "delta": -2,
-      "fecha": "2026-12-05",
-      "nota": "",
-      "precio": 3000,
-      "descuento": 0
-    },
-    {
-      "id": "mov-1796736189661-9535",
-      "productoId": "aros",
-      "productoNombre": "Aros",
-      "tipo": "venta",
-      "cantidad": 3,
-      "delta": -3,
       "fecha": "2026-12-05",
       "nota": "",
       "precio": 3000,

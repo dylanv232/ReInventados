@@ -474,5 +474,18 @@ window.PRODUCTOS = [
     "imagenes": [
       "img/prod-1796735680997-1.jpg"
     ]
+  },
+  {
+    "id": "prod-1796736295654",
+    "nombre": "Posavasos de 5",
+    "categoria": "Macramé",
+    "precio": "5000",
+    "descripcion": "",
+    "detalles": "",
+    "usos": "",
+    "estado": "disponible",
+    "imagenes": [
+      "img/prod-1796736295654-1.jpg"
+    ]
   }
 ];
