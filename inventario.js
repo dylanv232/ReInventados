@@ -1127,6 +1127,39 @@ window.INVENTARIO = {
   "costos": [
     {
       "tipo": "fijo",
+      "nombre": "Yute",
+      "fecha": "2026-11-24",
+      "valor": 5500,
+      "periodo": "diario",
+      "id": "costo-1796733968228-7029"
+    },
+    {
+      "tipo": "variable",
+      "nombre": "Carro arrastre",
+      "fecha": "2026-12-07",
+      "cantidad": 1,
+      "valorUnitario": 20000,
+      "total": 20000,
+      "id": "costo-1796733935787-3971"
+    },
+    {
+      "tipo": "fijo",
+      "nombre": "Patente municipal",
+      "fecha": "2026-12-08",
+      "valor": 5000,
+      "periodo": "diario",
+      "id": "costo-1796733892958-8187"
+    },
+    {
+      "tipo": "fijo",
+      "nombre": "Cuota semanal",
+      "fecha": "2026-12-04",
+      "valor": 8000,
+      "periodo": "diario",
+      "id": "costo-1796733876034-5894"
+    },
+    {
+      "tipo": "fijo",
       "nombre": "Cuota semanal x2",
       "fecha": "2026-11-28",
       "cantidad": 1,
